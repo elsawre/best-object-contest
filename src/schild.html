@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrance sign · Best Object Contest</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="schildseite">
+<div class="werkzeug">
+  <button class="knopf klein" type="button" id="drucken">Print</button>
+  <a class="knopf klein zweit" href="/admin">Add Wi-Fi details</a>
+</div>
+<article class="a4" id="blatt">
+  <header>
+    <span class="ober">Welcome!</span>
+    <h1>Best Object <span class="nowrap">Contest</span></h1>
+    <p>Bring an object. Vote for your favorite. The most coins wins.</p>
+  </header>
+  <div class="qr-paar" id="qr-paar"><p>Loading QR codes …</p></div>
+  <ol class="schritte">
+    <li>Scan the code and enter your name.</li>
+    <li>Take a photo of your object and give it a title. Nobody sees who brought it.</li>
+    <li>Write your object’s number on its little sign and put it in the display case.</li>
+    <li id="schritt-taler">Give your 100 coins to your favorite objects. Voting ends at midnight.</li>
+  </ol>
+  <footer><span id="fuss-zeit">Winners are announced at midnight.</span><br>Bribes are accepted in liquid form.</footer>
+</article>
+<script src="/static/app.js"></script>
+<script src="/static/schild.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b0810">
+<title>Admin · Best Object Contest</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="verwaltung">
+<header class="kopf">
+  <div class="kopf-text"><span class="marke">Admin · Best Object Contest</span><span class="uhr" id="uhr">&nbsp;</span></div>
+  <a class="knopf klein zweit" href="/buehne" target="_blank" rel="noopener">Stage</a>
+</header>
+<main class="inhalt">
+  <section class="karte" id="pin-box" hidden>
+    <h2>Admin PIN</h2>
+    <p class="leise">You find it in the Terminal window on the laptop.</p>
+    <form id="pin-form" class="pin-form">
+      <input id="pin-ein" inputmode="numeric" autocomplete="off" aria-label="Admin PIN">
+      <button class="knopf klein" type="submit">Continue</button>
+    </form>
+    <p class="fehlertext" id="pin-fehler" hidden></p>
+  </section>
+
+  <div class="admin-raster" id="admin" hidden>
+    <section class="karte">
+      <h2>Voting</h2>
+      <div class="status-zeile"><b id="phase-text"></b><span class="leise" id="phase-info"></span></div>
+      <div id="phase-knoepfe" class="reihe"></div>
+      <form id="f-zuschlag" class="karte unterkarte">
+        <label class="feld"><span>Voting ends at (then the results are shown)</span><input type="datetime-local" id="zuschlag" required></label>
+        <button class="knopf zweit" type="submit">Save time</button>
+      </form>
+    </section>
+
+    <section class="karte">
+      <h2>For tonight</h2>
+      <p class="leise" id="gast-hinweis">This link is in the QR code. Guests must be on the same Wi-Fi as this laptop.</p>
+      <code class="code" id="gast-url"></code>
+      <div class="reihe">
+        <a class="knopf" href="/buehne" target="_blank" rel="noopener">Open stage</a>
+        <a class="knopf zweit" href="/schild" target="_blank" rel="noopener">Entrance sign</a>
+      </div>
+      <p class="leise" id="statistik"></p>
+    </section>
+
+    <form class="karte" id="f-einst">
+      <h2>Settings</h2>
+      <label class="feld"><span>Number of winners shown on stage</span><input type="number" min="1" max="10" id="e-ehren"></label>
+      <label class="feld"><span>Wi-Fi name (for the sign and the stage)</span><input id="e-ssid" autocomplete="off"></label>
+      <label class="feld"><span>Wi-Fi password</span><input id="e-pass" autocomplete="off"></label>
+      <label class="feld"><span>Guest link (leave empty = automatic)</span><input id="e-url" autocomplete="off" inputmode="url"></label>
+      <button class="knopf" type="submit">Save settings</button>
+    </form>
+
+    <section class="karte" id="k-ergebnis" hidden>
+      <h2>Results</h2>
+      <p class="leise">With all names. Only visible here and on the stage.</p>
+      <div class="lauftext"><table class="liste" id="t-erg"></table></div>
+    </section>
+
+    <section class="karte">
+      <h2>Objects <span class="zahl" id="n-lose"></span></h2>
+      <p class="leise">No names here, so you hosts can vote fairly too.</p>
+      <div class="lauftext"><table class="liste" id="t-lose"></table></div>
+    </section>
+
+    <section class="karte">
+      <h2>Guests <span class="zahl" id="n-gaeste"></span></h2>
+      <p class="leise">Someone joined twice? Deleting a guest also deletes their votes and their object.</p>
+      <div class="lauftext"><table class="liste" id="t-gaeste"></table></div>
+    </section>
+
+    <form class="karte" id="f-reset">
+      <h2>Reset everything</h2>
+      <p class="leise">Deletes all guests, photos and votes, for example after testing. Settings and PIN stay.</p>
+      <label class="feld"><span>Type RESET to confirm</span><input id="r-text" autocomplete="off" autocapitalize="characters"></label>
+      <button class="knopf gefahr" type="submit">Reset</button>
+    </form>
+  </div>
+</main>
+<script src="/static/app.js"></script>
+<script src="/static/admin.js"></script>
+</body>
+</html>

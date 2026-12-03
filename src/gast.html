@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b0810">
+<title>Best Object Contest</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="gast">
+<header class="kopf">
+  <button class="paddle" id="paddle" type="button" data-act="karte" aria-label="Your guest card" hidden>
+    <svg viewBox="0 0 46 56" aria-hidden="true"><path d="M14 33L9 54L15.5 50L19 55L23 37Z" fill="#8f1d2c"/><path d="M32 33L37 54L30.5 50L27 55L23 37Z" fill="#b02a3a"/><ellipse cx="23" cy="21" rx="21" ry="20" fill="#fbf8f2"/><ellipse cx="23" cy="21" rx="17.5" ry="16.5" fill="none" stroke="#cfa95a" stroke-width="1.5"/></svg>
+    <b id="paddle-nr"></b>
+  </button>
+  <div class="kopf-text"><span class="marke">Best Object Contest</span><span class="uhr" id="uhr">&nbsp;</span></div>
+  <span class="netz" id="netz" title="Connection to the laptop"></span>
+</header>
+<nav class="reiter" id="reiter" role="tablist" aria-label="Sections" hidden></nav>
+<main class="inhalt" id="app"><p class="leise">Loading …</p></main>
+<div class="konto" id="konto" hidden>
+  <div class="konto-innen">
+    <div class="konto-zeile"><span class="konto-zahl" id="rest">100</span><span id="rest-text">coins left</span><span class="speicher" id="speicher" role="status"></span></div>
+    <div class="balken" aria-hidden="true"><i id="balken" style="width:0%"></i></div>
+  </div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="View" hidden>
+  <button class="lb-zu" type="button" data-act="zu" aria-label="Close">×</button>
+  <div id="lb-inhalt"></div>
+</div>
+<script src="/static/app.js"></script>
+<script src="/static/gast.js"></script>
+</body>
+</html>

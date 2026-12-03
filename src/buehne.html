@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage · Best Object Contest</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="buehne">
+<div class="live" id="live">
+  <section class="spot" id="spot" aria-live="polite"></section>
+  <aside class="tafel">
+    <h1>Best Object <span class="nowrap">Contest</span></h1>
+    <p class="unter">Vote for your favorite object!</p>
+    <div class="cd-block"><span class="cd-label" id="cd-label">Voting ends in</span><span class="cd" id="cd">&nbsp;</span></div>
+    <dl class="zahlen">
+      <div><dt>Guests</dt><dd id="z-bieter">0</dd></div>
+      <div><dt>Objects</dt><dd id="z-lose">0</dd></div>
+      <div><dt id="z-taler-name">Coins given</dt><dd id="z-taler">0</dd></div>
+    </dl>
+    <div class="qr-karte">
+      <div class="qr" id="qr"></div>
+      <div><b>Join and vote</b><span>Scan with your phone camera</span><span class="url" id="url"></span><span id="wlan" hidden></span></div>
+    </div>
+  </aside>
+</div>
+<div class="show" id="show" hidden></div>
+<div class="ecke">
+  <a href="/admin" target="_blank" rel="noopener">Admin</a>
+  <button type="button" id="b-zuschlag">Close voting</button>
+  <button type="button" id="b-voll">Full screen</button>
+</div>
+<script src="/static/app.js"></script>
+<script src="/static/buehne.js"></script>
+</body>
+</html>
