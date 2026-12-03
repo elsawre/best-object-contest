@@ -1,0 +1,10 @@
+# created when the contest runs: guests, votes and photos
+contest_data/
+
+# helper program for the online link (download it yourself)
+cloudflared
+cloudflared.exe
+
+__pycache__/
+*.pyc
+.DS_Store
